@@ -1,9 +1,0 @@
-# ===== Sprache: html-css =====
-node_modules/
-dist/
-*.css.map
-*.js.map
-.sass-cache/
-.npmrc
-.vercel/
-.netlify/
