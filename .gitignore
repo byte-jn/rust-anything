@@ -8,10 +8,9 @@ website/.void/
 website/.cloudflare/
 website/.wrangler/
 /result
-# ===== Sprache: bash =====
-.bash_history
-nohup.out
-*.pid
+# ===== Sprache: rust =====
+**/*.rs.bk
+*.pdb
 
 # ===== Allgemein: Geheimnisse (niemals committen) =====
 .env
@@ -47,110 +46,4 @@ temp/
 *.tmp
 *.temp
 *.bak
-*.swp
-*~
 *.log
-.DS_Store
-Thumbs.db
-desktop.ini
-.claude/settings.local.json
-.claude/worktrees/
-
-# ===== Sprache: c =====
-build/
-cmake-build-*/
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-compile_commands.json
-.clangd/
-.vs/
-*.o
-*.obj
-*.exe
-*.out
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-*.pdb
-*.ilk
-*.exp
-*.gch
-*.user
-*.suo
-
-# ===== Sprache: csharp =====
-bin/
-obj/
-*.nupkg
-TestResults/
-
-# ===== Sprache: go =====
-*.test
-coverage.out
-
-# ===== Sprache: html-css =====
-node_modules/
-dist/
-*.css.map
-*.js.map
-.sass-cache/
-.npmrc
-.vercel/
-.netlify/
-
-# ===== Sprache: java =====
-*.class
-out/
-.gradle/
-.classpath
-.project
-.settings/
-.idea/
-*.iml
-hs_err_pid*
-# Minecraft-Mods (Fabric/Forge): Laufzeitordner der Entwicklungsumgebung
-run/
-
-# ===== Sprache: php =====
-vendor/
-composer.phar
-auth.json
-.phpunit.result.cache
-.phpunit.cache/
-.php-cs-fixer.cache
-config.local.php
-
-# ===== Sprache: python =====
-*.py[cod]
-.venv/
-venv/
-env/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.tox/
-.coverage
-htmlcov/
-.ipynb_checkpoints/
-.pypirc
-
-# ===== Sprache: rust =====
-**/*.rs.bk
-
-# ===== Sprache: typescript =====
-npm-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.pnpm-store/
-coverage/
-*.tsbuildinfo
-.next/
-.nuxt/
-.svelte-kit/
-.turbo/
-.eslintcache
-.parcel-cache/

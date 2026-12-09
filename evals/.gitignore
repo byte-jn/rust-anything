@@ -1,1 +1,47 @@
 results/
+# ===== Sprache: bash =====
+.bash_history
+nohup.out
+*.pid
+
+# ===== Sprache: go =====
+bin/
+*.exe
+*.test
+coverage.out
+
+# ===== Sprache: python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.pypirc
+
+# ===== Sprache: typescript =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+coverage/
+*.tsbuildinfo
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.vercel/
+.netlify/
+.eslintcache
+.parcel-cache/
+.npmrc

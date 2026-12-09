@@ -1,0 +1,92 @@
+# ===== Sprache: c =====
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+.clangd/
+.vs/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.exp
+*.gch
+*.user
+*.suo
+
+# ===== Sprache: csharp =====
+bin/
+obj/
+*.nupkg
+TestResults/
+
+# ===== Sprache: go =====
+*.test
+coverage.out
+
+# ===== Sprache: java =====
+*.class
+target/
+out/
+.gradle/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+hs_err_pid*
+# Minecraft-Mods (Fabric/Forge): Laufzeitordner der Entwicklungsumgebung
+run/
+
+# ===== Sprache: php =====
+vendor/
+composer.phar
+auth.json
+.phpunit.result.cache
+.phpunit.cache/
+.php-cs-fixer.cache
+config.local.php
+
+# ===== Sprache: python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.pypirc
+
+# ===== Sprache: typescript =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+coverage/
+*.tsbuildinfo
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.vercel/
+.netlify/
+.eslintcache
+.parcel-cache/
+.npmrc
