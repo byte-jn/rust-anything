@@ -8,13 +8,11 @@ website/.void/
 website/.cloudflare/
 website/.wrangler/
 /result
-
 # ===== Sprache: bash =====
 .bash_history
 .history
 nohup.out
 *.pid
-*.lock
 
 # ===== Allgemein: Geheimnisse (niemals committen) =====
 .env
@@ -57,6 +55,11 @@ auth.json
 .aws/
 .ssh/
 .gnupg/
+# Beispiel- und Vorlagedateien ohne echte Werte bleiben erlaubt
+!*.example
+!*.example.*
+!*.sample
+!*.template
 
 # ===== Allgemein: Cache =====
 .cache/
@@ -191,7 +194,6 @@ storage/framework/views/
 .venv/
 venv/
 env/
-ENV/
 *.egg-info/
 .eggs/
 .tox/
